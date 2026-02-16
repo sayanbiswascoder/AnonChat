@@ -1,0 +1,10 @@
+{
+  "name": "chatingAppServer",
+  "version": "1.0.0",
+  "main": "main.js",
+  "author": "Sayan",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.7.1"
+  }
+}
